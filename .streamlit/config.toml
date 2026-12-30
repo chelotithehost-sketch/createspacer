@@ -1,0 +1,16 @@
+# Settings for AI Studio. Streamlit Community Cloud checks the app on its default port (8501),
+# so this file must not override server.port or server.address; pass such flags on the command
+# line only for a local run that needs a different port (e.g. --server.port 3000).
+[server]
+headless = true
+maxUploadSize = 5
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#4F46E5"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F5F7"
+textColor = "#111827"
+font = "sans serif"
