@@ -1,0 +1,18 @@
+# Settings for HF Studio. Values here apply to `streamlit run app.py`; on Streamlit
+# Community Cloud the host overrides the server section.
+[server]
+headless = true
+port = 3000
+address = "0.0.0.0"
+runOnSave = true
+maxUploadSize = 5
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#4F46E5"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F5F7"
+textColor = "#111827"
+font = "sans serif"
