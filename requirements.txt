@@ -1,0 +1,9 @@
+# Web UI
+streamlit>=1.45
+# Cloudflare Workers AI REST calls
+requests>=2.31
+# Calls the companion Google Colab notebook's Gradio server
+gradio_client>=1.0
+# Image handling (PNG encoding, transparent background removal, upscaling)
+pillow>=10
+numpy>=1.26

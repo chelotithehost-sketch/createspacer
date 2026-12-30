@@ -1,0 +1,10 @@
+# Generated images / videos and logs
+outputs/
+.logs/
+# Never commit secrets
+.streamlit/secrets.toml
+.env
+# Python
+__pycache__/
+*.pyc
+.venv/
